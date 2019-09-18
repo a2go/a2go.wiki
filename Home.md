@@ -4,4 +4,4 @@ What will be on the wiki? Anything that we identify as something which should be
 
 # Resources
 
-AfterTheTour
+[[AfterTheTour]]
