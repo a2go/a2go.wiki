@@ -29,3 +29,4 @@ Seriously.
 
 The patterns and interfaces in net/http are powerful and applicable in any good 3rd party web framework for Go. What you learn will be applicable to other frameworks should you be forced to adopt one in the future.
 
+There is a great talk by Mat Ryer from GopherCon 2019 [[How I Write HTTP Web Services after Eight Years|https://www.youtube.com/watch?v=rWBSMsLG8po]]
